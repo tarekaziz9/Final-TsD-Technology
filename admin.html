@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Admin Panel | TsD Technology</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <!-- Applies the saved theme before the page paints (prevents flashing) -->
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('tsd_theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+    } catch (e) { /* storage unavailable: keep default theme */ }
+  </script>
+</head>
+
+<body class="page-simple">
+  <!-- ==================== ICON LIBRARY (REUSED VIA <use>) ==================== -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1"/><circle cx="18" cy="20.5" r="1"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.500 2 8 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.500 17.500 19 19M19 5l-1.5 1.5M6.500 17.500 5 19"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.500 8 8 9 4.500-1 8-4 8-9V6z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.500"/><rect x="17" y="13" width="4" height="6" rx="1.500"/><path d="M19 19c0 1.500-2 2.500-5 2.500"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18M16 15h2M6 6l10-3 1 3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.500 7.200L4 21l1.800-5A8 8 0 1 1 21 12Z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10.500l7 3 3 7z"/><path d="m10 13.500 4.500-4.500"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.700 5.600 6.100.8-4.500 4.300 1.100 6.100L12 16.800l-5.400 3 1.100-6.100-4.500-4.300 6.100-.8z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.500v-9z"/><path d="m4 7.500 8 4.500 8-4.500M12 12v9"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c1-4 3.500-5.500 6.500-5.500s5.500 1.500 6.500 5.500M16 5a3.500 3.500 0 0 1 0 6.500M18 15c2 .7 3 2.200 3.500 5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.500"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="TsD Technology home">
+        <!-- === CUSTOMIZE LOGO HERE === -->
+        <img class="brand-logo" src="./assets/images/logo.svg" alt="" width="40" height="40" data-image="logo">
+        <span class="brand-text">TsD <span>Technology</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" href="./index.html">Store</a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch light or dark theme">
+          <svg class="icon theme-icon-sun"><use href="#i-sun"/></svg>
+          <svg class="icon theme-icon-moon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm auth-guest" id="authGuest" href="./auth.html">
+          <svg class="icon icon-sm"><use href="#i-user"/></svg>
+          <span>Login / Sign Up</span>
+        </a>
+        <div class="dropdown user-menu" id="authUser" data-dropdown hidden>
+          <button class="user-toggle" type="button" aria-expanded="false" data-dropdown-toggle>
+            <img class="avatar" id="userAvatar" src="./assets/images/default-avatar.svg" alt="">
+            <span class="user-name" id="userName">Account</span>
+            <svg class="icon icon-sm"><use href="#i-chevron"/></svg>
+          </button>
+          <div class="dropdown-menu dropdown-menu-right">
+            <a class="admin-link" href="./admin.html" data-admin-only hidden><svg class="icon icon-sm"><use href="#i-grid"/></svg> Admin Panel</a>
+            <a href="./profile.html#profile">My Profile</a>
+            <a href="./profile.html#orders">My Orders</a>
+            <button type="button" id="logoutButton">Logout</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="adminPage">
+    <!-- ==================== ADMIN LOGIN GATE ==================== -->
+    <section class="auth-main" id="adminGate" hidden>
+      <div class="auth-card">
+        <h1>Admin Login</h1>
+        <p class="muted">Only the store owner can open this panel.</p>
+        <div class="notice" id="gateNotice" hidden>You are signed in as <strong id="gateUser"></strong>, which is not an admin account.</div>
+        <p class="form-error" id="adminLoginError" role="alert" hidden></p>
+        <form class="stack" id="adminLoginForm">
+          <div class="field"><label for="adminEmail">Admin email</label><input id="adminEmail" name="email" type="email" required autocomplete="username"></div>
+          <div class="field"><label for="adminPassword">Password</label><input id="adminPassword" name="password" type="password" required autocomplete="current-password"></div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Open Admin Panel</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== ADMIN DASHBOARD ==================== -->
+    <div class="container dash" id="adminDashboard" hidden>
+      <aside class="dash-side">
+        <nav class="side-nav" aria-label="Admin">
+          <a href="#overview" data-tab-link="overview"><svg class="icon"><use href="#i-grid"/></svg> Overview</a>
+          <a href="#products" data-tab-link="products"><svg class="icon"><use href="#i-box"/></svg> Products</a>
+          <a href="#orders" data-tab-link="orders"><svg class="icon"><use href="#i-cart"/></svg> Orders</a>
+          <a href="#customers" data-tab-link="customers"><svg class="icon"><use href="#i-users"/></svg> Customers</a>
+          <a href="#settings" data-tab-link="settings"><svg class="icon"><use href="#i-settings"/></svg> Settings</a>
+          <a href="./profile.html#security"><svg class="icon"><use href="#i-lock"/></svg> Password</a>
+          <button type="button" id="adminLogout"><svg class="icon"><use href="#i-logout"/></svg> Logout</button>
+        </nav>
+      </aside>
+
+      <div class="dash-content">
+        <p class="notice notice-warn" id="defaultPasswordNotice" hidden>You are using the default password. <a class="text-link" href="./profile.html#security">Change it now</a>.</p>
+        <p class="notice">Data is stored in this browser. To publish product or number changes to visitors, use the download buttons in <a class="text-link" href="#settings">Settings</a>.</p>
+
+        <!-- Analytics -->
+        <section class="panel tab-panel" data-panel="overview">
+          <h1>Overview</h1>
+          <div class="stat-grid">
+          <article class="stat-card stat-main"><small>Total Revenue (confirmed)</small><strong id="statRevenue">0</strong></article>
+          <article class="stat-card"><small>Total Products Sold</small><strong id="statSold">0</strong></article>
+          <article class="stat-card"><small>Total Orders</small><strong id="statOrders">0</strong></article>
+          <article class="stat-card stat-ok"><small>Confirmed Orders</small><strong id="statConfirmed">0</strong></article>
+          <article class="stat-card stat-wait"><small>Pending Orders</small><strong id="statPending">0</strong></article>
+          <article class="stat-card stat-no"><small>Cancelled Orders</small><strong id="statCancelled">0</strong></article>
+          </div>
+          <h2 class="panel-sub">Recent orders</h2>
+          <div class="table-wrap"><table><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th></tr></thead><tbody id="recentOrders"></tbody></table></div>
+        </section>
+
+        <!-- Product management -->
+        <section class="panel tab-panel" data-panel="products" hidden>
+          <div class="panel-bar"><h1>Products</h1><button class="btn btn-primary btn-sm" type="button" id="addProductButton"><svg class="icon icon-sm"><use href="#i-plus"/></svg> Add Product</button></div>
+          <div class="table-wrap"><table><thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Actions</th></tr></thead><tbody id="productRows"></tbody></table></div>
+        </section>
+
+        <!-- Order management -->
+        <section class="panel tab-panel" data-panel="orders" hidden>
+          <div class="panel-bar"><h1>Orders</h1>
+            <div class="row-actions">
+              <input class="control" id="orderSearch" type="search" placeholder="Search name, phone, TrxID" aria-label="Search orders">
+              <select class="control" id="orderFilter" aria-label="Filter by status"><option>All</option><option>Pending</option><option>Confirmed</option><option>Cancelled</option></select>
+            </div>
+          </div>
+          <div class="table-wrap"><table><thead><tr><th>Order & time</th><th>Customer</th><th>Product(s)</th><th>Payment</th><th>Status</th></tr></thead><tbody id="orderRows"></tbody></table></div>
+        </section>
+
+        <!-- Registered users -->
+        <section class="panel tab-panel" data-panel="customers" hidden>
+          <h1>Registered Users</h1>
+          <div class="table-wrap"><table><thead><tr><th>Name</th><th>Phone</th><th>Email</th><th>Sign-in</th><th>Orders</th><th>Joined</th></tr></thead><tbody id="userRows"></tbody></table></div>
+        </section>
+
+        <!-- Site & support settings -->
+        <section class="panel tab-panel" data-panel="settings" hidden>
+          <h1>Site &amp; Support Settings</h1>
+          <form class="stack" id="settingsForm">
+            <div class="field-row">
+              <div class="field"><label for="s_whatsappNumber">WhatsApp support &amp; order number</label><input id="s_whatsappNumber" name="whatsappNumber" type="text" required inputmode="tel"></div>
+              <div class="field"><label for="s_telegram">Telegram username or link</label><input id="s_telegram" name="telegramLink" type="text" placeholder="@yourusername"></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="s_bkashMerchant">bKash Merchant</label><input id="s_bkashMerchant" name="bkashMerchant" type="text" required inputmode="tel"></div>
+              <div class="field"><label for="s_bkashPersonal">bKash Personal</label><input id="s_bkashPersonal" name="bkashPersonal" type="text" required inputmode="tel"></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="s_nagadPersonal">Nagad Personal</label><input id="s_nagadPersonal" name="nagadPersonal" type="text" required inputmode="tel"></div>
+              <div class="field"><label for="s_rocketPersonal">Rocket Personal</label><input id="s_rocketPersonal" name="rocketPersonal" type="text" required inputmode="tel"></div>
+            </div>
+            <label class="check-field"><input type="checkbox" name="requireSenderLast4"> Require the sender's last 4 digits at checkout</label>
+            <div class="row-actions">
+              <button class="btn btn-primary" type="submit">Save Settings</button>
+              <button class="btn btn-ghost" type="button" id="resetSettings">Reset to config.js</button>
+            </div>
+          </form>
+          <h2 class="panel-sub">Publish changes to your website</h2>
+          <p class="muted">Download these files, replace the ones in the <code>js</code> folder, then upload the site again.</p>
+          <div class="row-actions">
+            <button class="btn btn-ghost" type="button" id="exportConfig">Download config.js</button>
+            <button class="btn btn-ghost" type="button" id="exportData">Download data.js</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== ADD / EDIT PRODUCT POPUP ==================== -->
+  <div class="modal" id="productEditor" role="dialog" aria-modal="true" aria-labelledby="productFormTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog modal-wide" tabindex="-1">
+      <header class="panel-head">
+        <h2 id="productFormTitle">Add Product</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="modal-scroll">
+        <form class="stack editor-form" id="productForm" novalidate>
+          <div class="field-row">
+            <div class="field"><label for="fTitle">Title</label><input id="fTitle" name="title" type="text" required maxlength="120"></div>
+            <div class="field"><label for="fCategory">Category</label><select id="fCategory" name="category"></select></div>
+          </div>
+          <div class="field-row field-row-3">
+            <div class="field"><label for="fRegular">Regular price (৳)</label><input id="fRegular" name="regularPrice" type="number" min="1" step="1" required></div>
+            <div class="field"><label for="fSale">Discount price (৳) <em>optional</em></label><input id="fSale" name="salePrice" type="number" min="1" step="1"></div>
+            <div class="field"><label for="fRating">Rating 1-5 <em>optional</em></label><input id="fRating" name="rating" type="number" min="1" max="5" step="0.1"></div>
+          </div>
+          <div class="field"><label for="fDescription">Detailed description</label><textarea id="fDescription" name="description" rows="4" maxlength="2000"></textarea></div>
+          <div class="field"><label for="fFeatures">Features <em>one per line</em></label><textarea id="fFeatures" name="features" rows="4" maxlength="1000"></textarea></div>
+          <div class="slot-grid">
+              <div class="image-slot">
+                <strong>Image 1 (main, required)</strong>
+                <div class="slot-preview"><img id="imagePreview1" alt="Image 1 preview" hidden></div>
+                <input id="imageUrl1" type="text" aria-label="Image 1 URL" placeholder="Image URL or ./assets/images/file.png">
+                <div class="row-actions">
+                  <label class="btn btn-ghost btn-sm file-btn">Upload<input id="imageFile1" type="file" accept="image/*"></label>
+                  <button class="btn btn-ghost btn-sm" type="button" id="imageClear1">Clear</button>
+                </div>
+              </div>
+              <div class="image-slot">
+                <strong>Image 2 (optional)</strong>
+                <div class="slot-preview"><img id="imagePreview2" alt="Image 2 preview" hidden></div>
+                <input id="imageUrl2" type="text" aria-label="Image 2 URL" placeholder="Image URL or ./assets/images/file.png">
+                <div class="row-actions">
+                  <label class="btn btn-ghost btn-sm file-btn">Upload<input id="imageFile2" type="file" accept="image/*"></label>
+                  <button class="btn btn-ghost btn-sm" type="button" id="imageClear2">Clear</button>
+                </div>
+              </div>
+              <div class="image-slot">
+                <strong>Image 3 (optional)</strong>
+                <div class="slot-preview"><img id="imagePreview3" alt="Image 3 preview" hidden></div>
+                <input id="imageUrl3" type="text" aria-label="Image 3 URL" placeholder="Image URL or ./assets/images/file.png">
+                <div class="row-actions">
+                  <label class="btn btn-ghost btn-sm file-btn">Upload<input id="imageFile3" type="file" accept="image/*"></label>
+                  <button class="btn btn-ghost btn-sm" type="button" id="imageClear3">Clear</button>
+                </div>
+              </div>
+              </div>
+          <p class="form-error" id="productFormError" role="alert" hidden></p>
+          <button class="btn btn-primary btn-lg" type="submit">Save Product</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING LIVE CHAT (OPENS WHATSAPP DIRECTLY) ==================== -->
+  <a class="support-fab" href="https://wa.me/8801580987271?text=Hello%20TsD%20Technology,%20I%20need%20help!" target="_blank" rel="noopener" data-support="whatsapp" aria-label="Chat on WhatsApp">
+    <svg class="icon"><use href="#i-chat"/></svg>
+    <span class="fab-tooltip" aria-hidden="true">Chat on WhatsApp</span>
+  </a>
+
+  <!-- ==================== TOAST NOTIFICATIONS ==================== -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+<!-- Firebase App (Core), Auth এবং Firestore SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+
+
+  <!-- ==================== SCRIPTS (ORDER MATTERS) ==================== -->
+  <script src="./js/config.js" defer></script>
+  <script src="./js/data.js" defer></script>
+  <script src="./js/auth.js" defer></script>
+  <script src="./js/app.js" defer></script>
+  <script src="./js/admin.js" defer></script>
+</body>
+</html>

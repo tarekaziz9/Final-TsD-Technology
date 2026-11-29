@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2258436024701988');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2258436024701988&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  <!-- ==================== META & SEO (EDIT TITLE / DESCRIPTION HERE) ==================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TsD Technology | Digital Software, Licenses &amp; IT Solutions</title>
+  <meta name="description" content="TsD Technology offers digital software, licenses and IT solutions with simple mobile-wallet checkout and direct support on WhatsApp and Telegram.">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://tsdtechnology.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TsD Technology">
+  <meta property="og:description" content="Digital software, licenses and IT solutions.">
+  <meta property="og:url" content="https://tsdtechnology.com/">
+  <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" data-icon>
+
+  <!-- ==================== FONTS & STYLESHEETS ==================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/animations.css">
+
+  <!-- Applies the saved theme before the page paints (prevents flashing) -->
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('tsd_theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+    } catch (e) { /* storage unavailable: keep default theme */ }
+  </script>
+</head>
+
+<body>
+  <!-- ==================== ICON LIBRARY (REUSED VIA <use>) ==================== -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1"/><circle cx="18" cy="20.5" r="1"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.500 2 8 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.500 17.500 19 19M19 5l-1.5 1.5M6.500 17.500 5 19"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.500 8 8 9 4.500-1 8-4 8-9V6z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.500"/><rect x="17" y="13" width="4" height="6" rx="1.500"/><path d="M19 19c0 1.500-2 2.500-5 2.500"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18M16 15h2M6 6l10-3 1 3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.500 7.200L4 21l1.800-5A8 8 0 1 1 21 12Z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10.500l7 3 3 7z"/><path d="m10 13.500 4.500-4.500"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.700 5.600 6.100.8-4.500 4.300 1.100 6.100L12 16.800l-5.400 3 1.100-6.100-4.500-4.300 6.100-.8z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.500v-9z"/><path d="m4 7.500 8 4.500 8-4.500M12 12v9"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c1-4 3.500-5.500 6.500-5.500s5.500 1.500 6.500 5.500M16 5a3.500 3.500 0 0 1 0 6.500M18 15c2 .7 3 2.200 3.500 5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.500"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ==================== HEADER / NAVBAR SECTION ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+
+      <!-- Brand logo -->
+      <a class="brand" href="./index.html" aria-label="TsD Technology home">
+        <!-- === CUSTOMIZE LOGO HERE === -->
+        <img class="brand-logo" src="./assets/images/logo.svg" alt="" width="40" height="40" data-image="logo">
+        <span class="brand-text">TsD <span>Technology</span></span>
+      </a>
+
+      <!-- Navigation links -->
+      <nav class="primary-nav" id="primaryNav" aria-label="Main">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#products">Products</a>
+
+        <div class="dropdown" data-dropdown>
+          <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" data-dropdown-toggle>
+            Categories <svg class="icon icon-sm"><use href="#i-chevron"/></svg>
+          </button>
+          <!-- Category slugs must match js/data.js -->
+          <div class="dropdown-menu" id="categoryMenu">
+            <a href="#products" data-category="windows-office">Windows &amp; Office</a>
+            <a href="#products" data-category="design-video">Design &amp; Video Editing</a>
+            <a href="#products" data-category="antivirus-security">Antivirus &amp; Security</a>
+            <a href="#products" data-category="vpn-cloud">VPN &amp; Cloud</a>
+            <a href="#products" data-category="scripts-ai">Web Scripts &amp; AI Tools</a>
+          </div>
+        </div>
+
+        <a class="nav-link" href="#how-it-works">How It Works</a>
+        <a class="nav-link" href="#footer">Contact</a>
+      </nav>
+
+      <!-- Live search -->
+      <div class="search" id="searchBox" role="search">
+        <svg class="icon icon-sm"><use href="#i-search"/></svg>
+        <input id="searchInput" type="search" placeholder="Search software..." autocomplete="off" aria-label="Search products">
+        <div class="search-results" id="searchResults" hidden></div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch light or dark theme">
+          <svg class="icon theme-icon-sun"><use href="#i-sun"/></svg>
+          <svg class="icon theme-icon-moon"><use href="#i-moon"/></svg>
+        </button>
+
+        <button class="icon-btn" id="cartButton" type="button" aria-label="Open cart" data-open="cartDrawer">
+          <svg class="icon"><use href="#i-cart"/></svg>
+          <span class="cart-badge" id="cartBadge" hidden>0</span>
+        </button>
+
+        <!-- Shown when logged out -->
+        <a class="btn btn-primary btn-sm auth-guest" id="authGuest" href="./auth.html">
+          <svg class="icon icon-sm"><use href="#i-user"/></svg>
+          <span>Login / Sign Up</span>
+        </a>
+
+        <!-- Shown when logged in (toggled by js/app.js) -->
+        <div class="dropdown user-menu" id="authUser" data-dropdown hidden>
+          <button class="user-toggle" type="button" aria-expanded="false" data-dropdown-toggle>
+            <img class="avatar" id="userAvatar" src="./assets/images/default-avatar.svg" alt="">
+            <span class="user-name" id="userName">Account</span>
+            <svg class="icon icon-sm"><use href="#i-chevron"/></svg>
+          </button>
+          <div class="dropdown-menu dropdown-menu-right">
+            <a class="admin-link" href="./admin.html" data-admin-only hidden><svg class="icon icon-sm"><use href="#i-grid"/></svg> Admin Panel</a>
+            <a href="./profile.html#profile">My Profile</a>
+            <a href="./profile.html#orders">My Orders</a>
+            <button type="button" id="logoutButton">Logout</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO SECTION (EDIT HEADLINE & TEXT HERE) ==================== -->
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-enter"><span class="live-dot"></span> Digital delivery &middot; Support 24/7</p>
+          <h1 class="hero-enter">Genuine software.<br><span class="gradient-text">Delivered digitally.</span></h1>
+          <p class="hero-lead hero-enter">Licenses, creative tools, security and IT solutions from TsD Technology. Pay with bKash, Nagad or Rocket and get help from a real person whenever you need it.</p>
+          <div class="hero-actions hero-enter">
+            <a class="btn btn-primary btn-lg btn-sheen" href="#products">
+              Browse products <svg class="icon icon-sm"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://wa.me/8801580987271?text=Hello%20TsD%20Technology,%20I%20need%20help!" target="_blank" rel="noopener" data-support="whatsapp">
+              <svg class="icon icon-sm"><use href="#i-chat"/></svg> Ask on WhatsApp
+            </a>
+          </div>
+          <ul class="hero-points hero-enter">
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Instant digital delivery</li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg> Genuine licenses</li>
+            <li><svg class="icon icon-sm"><use href="#i-check"/></svg> 24/7 support</li>
+          </ul>
+        </div>
+
+        <!-- Hero banner and floating labels -->
+        <div class="hero-visual hero-enter">
+          <!-- === CUSTOMIZE HERO BANNER IMAGE HERE === (best size 800 x 640) -->
+          <img class="hero-media float-slow" src="./assets/images/hero-banner.svg" alt="How ordering works: choose software, pay by mobile wallet, receive delivery" width="800" height="640" data-image="heroBanner">
+          <div class="float-chip chip-top float-fast"><svg class="icon"><use href="#i-shield"/></svg> Genuine license</div>
+          <div class="float-chip chip-bottom float-medium"><svg class="icon"><use href="#i-headset"/></svg> Human support</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TRUST HIGHLIGHTS SECTION ==================== -->
+    <section class="highlights" aria-label="Why choose us">
+      <div class="container highlight-grid">
+        <article class="highlight reveal">
+          <span class="highlight-icon"><svg class="icon"><use href="#i-bolt"/></svg></span>
+          <div><h3>Fast delivery</h3><p>Digital products sent straight to you.</p></div>
+        </article>
+        <article class="highlight reveal">
+          <span class="highlight-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+          <div><h3>Genuine licenses</h3><p>Clear product details before you pay.</p></div>
+        </article>
+        <article class="highlight reveal">
+          <span class="highlight-icon"><svg class="icon"><use href="#i-wallet"/></svg></span>
+          <div><h3>Local payments</h3><p>bKash, Nagad and Rocket accepted.</p></div>
+        </article>
+        <article class="highlight reveal">
+          <span class="highlight-icon"><svg class="icon"><use href="#i-headset"/></svg></span>
+          <div><h3>24/7 support</h3><p>Reach us on WhatsApp or Telegram.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CATEGORIES & PRODUCT GRID SECTION ==================== -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Store</p>
+          <h2>Find the right tool for the job</h2>
+          <p>Filter by category, search by name, or sort by price.</p>
+        </div>
+
+        <div class="catalog-bar reveal">
+          <div class="filter-row" id="categoryFilters" role="group" aria-label="Filter by category">
+            <button class="filter-chip is-active" type="button" data-category="all" aria-pressed="true">All Products</button>
+            <button class="filter-chip" type="button" data-category="windows-office" aria-pressed="false">Windows &amp; Office</button>
+            <button class="filter-chip" type="button" data-category="design-video" aria-pressed="false">Design &amp; Video Editing</button>
+            <button class="filter-chip" type="button" data-category="antivirus-security" aria-pressed="false">Antivirus &amp; Security</button>
+            <button class="filter-chip" type="button" data-category="vpn-cloud" aria-pressed="false">VPN &amp; Cloud</button>
+            <button class="filter-chip" type="button" data-category="scripts-ai" aria-pressed="false">Web Scripts &amp; AI Tools</button>
+          </div>
+
+          <div class="catalog-tools">
+            <span class="result-count" id="resultCount" aria-live="polite"></span>
+            <label class="sort-field">
+              <span class="sr-only">Sort products</span>
+              <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- js/app.js replaces these loading placeholders with real products -->
+        <div class="product-grid" id="productGrid">
+          <div class="skeleton-card" aria-hidden="true"><div></div><span></span><span></span></div>
+          <div class="skeleton-card" aria-hidden="true"><div></div><span></span><span></span></div>
+          <div class="skeleton-card" aria-hidden="true"><div></div><span></span><span></span></div>
+          <div class="skeleton-card" aria-hidden="true"><div></div><span></span><span></span></div>
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <svg class="icon icon-xl"><use href="#i-search"/></svg>
+          <h3>No products found</h3>
+          <p>Try another search word or category.</p>
+          <button class="btn btn-ghost" type="button" id="resetFilters">Show all products</button>
+        </div>
+
+        <noscript><p class="empty-state">Please enable JavaScript to view products and place orders.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS SECTION ==================== -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Simple checkout</p>
+          <h2>Three steps, no friction</h2>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card reveal"><span class="step-number">01</span><h3>Pick a product</h3><p>Compare details and images, then press Buy Now.</p></li>
+          <li class="step-card reveal"><span class="step-number">02</span><h3>Send payment</h3><p>Copy the wallet number, pay the total and enter your last 4 digits.</p></li>
+          <li class="step-card reveal"><span class="step-number">03</span><h3>Confirm on WhatsApp</h3><p>Send the pre-filled order message. We verify and deliver.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER SECTION (EDIT LINKS & INFO HERE) ==================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+
+      <!-- Column 1: Company bio & social links -->
+      <div class="footer-col footer-about">
+        <a class="brand" href="./index.html">
+          <!-- === CUSTOMIZE LOGO HERE === -->
+        <img class="brand-logo" src="./assets/images/logo.svg" alt="" width="40" height="40" data-image="logo">
+          <span class="brand-text">TsD <span>Technology</span></span>
+        </a>
+        <!-- EDIT: your company bio -->
+        <p>TsD Technology offers premium apps, software licenses and IT solutions, with local mobile-wallet payment and direct support.</p>
+        <!-- EDIT: social links (copy a line to add another profile) -->
+        <div class="social-row">
+          <a href="https://www.facebook.com/tarekrahman109" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">Fb</a>
+          <a href="https://wa.me/8801580987271?text=Hello%20TsD%20Technology,%20I%20need%20help!" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" data-support="whatsapp">Wa</a>
+          <button type="button" aria-label="Telegram" title="Telegram" data-support="telegram">Tg</button>
+        </div>
+      </div>
+
+      <!-- Column 2: Shop links -->
+      <nav class="footer-col" aria-label="Shop">
+        <h4>Shop</h4>
+        <a href="#products" data-category="windows-office">Windows &amp; Office</a>
+        <a href="#products" data-category="design-video">Design &amp; Video Editing</a>
+        <a href="#products" data-category="antivirus-security">Antivirus &amp; Security</a>
+        <a href="#products" data-category="vpn-cloud">VPN &amp; Cloud</a>
+        <a href="#products" data-category="scripts-ai">Web Scripts &amp; AI Tools</a>
+      </nav>
+
+      <!-- Column 3: Quick links (EDIT policy text in policies.html) -->
+      <nav class="footer-col" aria-label="Quick links">
+        <h4>Quick Links</h4>
+        <a href="./profile.html#profile">My Account</a>
+        <a href="./profile.html#orders">My Orders</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="./policies.html#refund">Refund Policy</a>
+        <a href="./policies.html#privacy">Privacy Policy</a>
+        <a href="./policies.html#terms">Terms of Service</a>
+      </nav>
+
+      <!-- Column 4: Contact (EDIT: address & email) -->
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          Puran Dhaka<br>
+          Bangladesh
+        </address>
+        <!-- EDIT: put your email in both places -->
+        <a href="mailto:tsdtarekofficial@gmail.com">tsdtarekofficial@gmail.com</a>
+        <a href="https://wa.me/8801580987271?text=Hello%20TsD%20Technology,%20I%20need%20help!" target="_blank" rel="noopener" data-support="whatsapp">WhatsApp: <span data-site="whatsappDisplay">01580987271</span></a>
+
+        <h5>We accept</h5>
+        <ul class="payment-badges">
+          <li class="badge-bkash">bKash</li>
+          <li class="badge-nagad">Nagad</li>
+          <li class="badge-rocket">Rocket</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright bar -->
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> TsD Technology. All rights reserved.</p>
+      <p>Product names and trademarks belong to their respective owners.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT CARD TEMPLATE (EDIT CARD LAYOUT HERE) ==================== -->
+  <template id="productCardTemplate">
+    <article class="product-card reveal">
+      <button class="product-media" type="button" data-action="view">
+        <img data-field="image" src="" alt="" loading="lazy">
+        <span class="discount-tag" data-field="discount"></span>
+      </button>
+      <div class="product-body">
+        <div class="product-meta">
+          <span class="category-tag" data-field="category"></span>
+          <span class="rating"><svg class="icon icon-sm"><use href="#i-star"/></svg> <span data-field="rating"></span></span>
+        </div>
+        <h3 class="product-title"><button type="button" data-action="view" data-field="title"></button></h3>
+        <div class="price-row">
+          <strong class="price" data-field="price"></strong>
+          <del class="old-price" data-field="oldPrice"></del>
+        </div>
+        <div class="card-actions">
+          <button class="icon-btn add-cart-btn" type="button" data-action="add-to-cart" aria-label="Add to cart">
+            <svg class="icon"><use href="#i-cart"/></svg>
+            <svg class="icon plus-mark"><use href="#i-plus"/></svg>
+          </button>
+          <button class="btn btn-buy btn-sheen" type="button" data-action="buy-now">
+            <svg class="icon icon-sm"><use href="#i-bolt"/></svg> Buy Now
+          </button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <!-- ==================== PRODUCT DETAILS MODAL ==================== -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog modal-wide" tabindex="-1">
+      <button class="icon-btn modal-close" type="button" data-close aria-label="Close">
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+      <div class="modal-scroll">
+        <div class="product-detail">
+          <!-- 3-image gallery -->
+          <div class="gallery">
+            <div class="gallery-main"><img id="galleryMain" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""></div>
+            <div class="gallery-thumbs" id="galleryThumbs"></div>
+          </div>
+          <div class="detail-info">
+            <div class="product-meta">
+              <span class="category-tag" id="modalCategory"></span>
+              <span class="rating"><svg class="icon icon-sm"><use href="#i-star"/></svg> <span id="modalRating"></span></span>
+            </div>
+            <h2 id="modalTitle">Product details</h2>
+            <div class="price-row price-row-lg">
+              <strong class="price" id="modalPrice"></strong>
+              <del class="old-price" id="modalOldPrice"></del>
+              <span class="save-pill" id="modalDiscount"></span>
+            </div>
+            <p class="detail-description" id="modalDescription"></p>
+            <h3 class="detail-subhead">What you get</h3>
+            <ul class="feature-list" id="modalFeatures"></ul>
+            <div class="detail-actions">
+              <button class="btn btn-ghost btn-lg" type="button" id="modalAddToCart">
+                <svg class="icon icon-sm"><use href="#i-cart"/></svg> Add to Cart
+              </button>
+              <button class="btn btn-buy btn-lg btn-sheen" type="button" id="modalBuyNow">
+                <svg class="icon icon-sm"><use href="#i-bolt"/></svg> Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CART DRAWER ==================== -->
+  <div class="modal drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <aside class="modal-dialog drawer-panel" tabindex="-1">
+      <header class="panel-head">
+        <h2 id="cartTitle">Your Cart</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Close cart">
+          <svg class="icon"><use href="#i-close"/></svg>
+        </button>
+      </header>
+      <div class="drawer-body">
+        <div class="empty-state" id="cartEmpty">
+          <svg class="icon icon-xl"><use href="#i-cart"/></svg>
+          <h3>Your cart is empty</h3>
+          <p>Products you add will appear here.</p>
+        </div>
+        <!-- Items use: .cart-item > img + .cart-item-info + .cart-item-side -->
+        <ul class="cart-list" id="cartItems"></ul>
+      </div>
+      <footer class="drawer-foot">
+        <div class="total-row"><span>Total</span><strong id="cartTotal">৳0</strong></div>
+        <button class="btn btn-buy btn-lg btn-block btn-sheen" type="button" id="checkoutFromCart" disabled>Proceed to Checkout</button>
+      </footer>
+    </aside>
+  </div>
+
+  <!-- ==================== CHECKOUT MODAL ==================== -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog modal-checkout" tabindex="-1">
+      <header class="panel-head">
+        <div>
+          <h2 id="checkoutTitle">Secure Checkout</h2>
+          <p>Pay, enter the last 4 digits, then confirm.</p>
+        </div>
+        <button class="icon-btn" type="button" data-close aria-label="Close checkout">
+          <svg class="icon"><use href="#i-close"/></svg>
+        </button>
+      </header>
+
+      <div class="modal-scroll">
+        <form id="checkoutForm">
+          <!-- Order summary -->
+          <div class="order-summary">
+            <ul id="checkoutItems"></ul>
+            <div class="total-row"><span>Total payable</span><strong id="checkoutTotal">৳0</strong></div>
+          </div>
+
+          <!-- 1. Customer details -->
+          <fieldset class="form-section">
+            <legend><span>1</span> Your details</legend>
+            <div class="field">
+              <label for="customerName">Full name</label>
+              <input id="customerName" name="fullName" type="text" autocomplete="name" placeholder="Your full name" required minlength="2" maxlength="60">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="customerPhone">Phone number</label>
+                <input id="customerPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="01XXXXXXXXX" required pattern="(\+?88)?01[3-9][0-9]{8}" title="Enter a valid Bangladeshi mobile number">
+              </div>
+              <div class="field">
+                <label for="customerEmail">Email address</label>
+                <input id="customerEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="100">
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 2. Payment method (numbers come from js/config.js) -->
+          <fieldset class="form-section">
+            <legend><span>2</span> Payment method</legend>
+            <div class="payment-grid" id="paymentOptions">
+              <label class="payment-card pay-bkash">
+                <input type="radio" name="paymentMethod" value="bkashMerchant" required>
+                <span class="payment-card-body"><strong>bKash</strong><small>Merchant &middot; Payment</small></span>
+              </label>
+              <label class="payment-card pay-bkash">
+                <input type="radio" name="paymentMethod" value="bkashPersonal">
+                <span class="payment-card-body"><strong>bKash</strong><small>Personal &middot; Send Money</small></span>
+              </label>
+              <label class="payment-card pay-nagad">
+                <input type="radio" name="paymentMethod" value="nagad">
+                <span class="payment-card-body"><strong>Nagad</strong><small>Personal &middot; Send Money</small></span>
+              </label>
+              <label class="payment-card pay-rocket">
+                <input type="radio" name="paymentMethod" value="rocket">
+                <span class="payment-card-body"><strong>Rocket</strong><small>Personal &middot; Send Money</small></span>
+              </label>
+            </div>
+
+            <div class="payment-panel" id="paymentPanel" hidden>
+              <div class="pay-number-row">
+                <div>
+                  <small id="paymentLabel">Payment number</small>
+                  <output class="pay-number" id="paymentNumber">—</output>
+                </div>
+                <button class="btn btn-primary btn-sm copy-btn" type="button" id="copyNumberBtn">
+                  <span class="copy-default"><svg class="icon icon-sm"><use href="#i-copy"/></svg> Copy Number</span>
+                  <span class="copy-done"><svg class="icon icon-sm"><use href="#i-check"/></svg> Copied!</span>
+                </button>
+              </div>
+              <p id="paymentInstructions"></p>
+            </div>
+          </fieldset>
+
+          <!-- 3. Payment proof -->
+          <fieldset class="form-section">
+            <legend><span>3</span> Payment proof</legend>
+            <div class="field-row">
+              <div class="field">
+                <label for="senderLast4">Last 4 digits of sender number <em id="last4Hint">(Required)</em></label>
+                <input id="senderLast4" name="senderLast4" type="text" inputmode="numeric" placeholder="1234" required pattern="[0-9]{4}" minlength="4" maxlength="4" title="Enter exactly 4 digits" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="trxId">Transaction ID (TrxID) <em>(Optional)</em></label>
+                <input id="trxId" name="trxId" type="text" placeholder="e.g. 9A7BC2D4EF" pattern="[A-Za-z0-9]{6,25}" maxlength="25" title="6 to 25 letters and numbers" autocomplete="off" autocapitalize="characters">
+              </div>
+            </div>
+          </fieldset>
+
+          <p class="form-error" id="checkoutError" role="alert" hidden></p>
+
+          <button class="btn btn-buy btn-lg btn-block btn-sheen" type="submit" id="confirmOrderBtn">
+            <svg class="icon icon-sm"><use href="#i-check"/></svg> Confirm Order
+          </button>
+          <p class="form-note">WhatsApp opens with your order details. Press <strong>Send</strong> there so we receive it.</p>
+        </form>
+
+        <!-- Shown after the order is saved -->
+        <div class="checkout-success" id="checkoutSuccess" hidden>
+          <span class="success-mark"><svg class="icon icon-xl"><use href="#i-check"/></svg></span>
+          <h3>Order saved: <span id="successOrderId"></span></h3>
+          <p>One last step: send the WhatsApp message so we can verify your payment.</p>
+          <a class="btn btn-whatsapp btn-lg" id="successWhatsapp" href="https://wa.me/8801580987271" target="_blank" rel="noopener">
+            <svg class="icon icon-sm"><use href="#i-send"/></svg> Open WhatsApp
+          </a>
+          <a class="text-link" id="successOrdersLink" href="./profile.html#orders">View My Orders</a>
+        </div>
+
+        <!-- Checkout support box -->
+        <div class="support-box">
+          <span class="highlight-icon"><svg class="icon"><use href="#i-headset"/></svg></span>
+          <div>
+            <strong>Trouble paying?</strong>
+            <p>We can help. WhatsApp: <span data-site="whatsappDisplay">01580987271</span></p>
+            <div class="support-actions">
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/8801580987271?text=Hello%20TsD%20Technology,%20I%20need%20help!" target="_blank" rel="noopener" data-support="whatsapp">Message on WhatsApp</a>
+              <button class="btn btn-telegram btn-sm" type="button" data-support="telegram">Contact on Telegram</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING LIVE CHAT (OPENS WHATSAPP DIRECTLY) ==================== -->
+  <a class="support-fab" href="https://wa.me/8801580987271?text=Hello%20TsD%20Technology,%20I%20need%20help!" target="_blank" rel="noopener" data-support="whatsapp" aria-label="Chat on WhatsApp">
+    <svg class="icon"><use href="#i-chat"/></svg>
+    <span class="fab-tooltip" aria-hidden="true">Chat on WhatsApp</span>
+  </a>
+
+  <!-- ==================== TOAST NOTIFICATIONS ==================== -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+
+<!-- Firebase App (Core), Auth এবং Firestore SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+
+
+  <!-- ==================== SCRIPTS (ORDER MATTERS) ==================== -->
+  <script src="./js/config.js" defer></script>
+  <script src="./js/data.js" defer></script>
+  <script src="./js/auth.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
